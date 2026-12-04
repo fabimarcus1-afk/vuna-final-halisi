@@ -1,0 +1,24 @@
+# VUNA Halisi
+- [ ] Restyle welcome reminders as discreet Lovable-inspired bottom notifications and deliver an updated complete source ZIP.
+- [x] Show private due farm/animal-care reminders as compact dismissible notifications on the welcome screen, using existing saved reminders.
+- [x] Replace the first authentication page’s Google/Lovable choices with the deferred Halisi selfie entry, without capture or simulated authentication.
+- [x] Link welcome entry to account access and save an owner-only agricultural profile; defer Halisi API verification.
+- [x] Deliver a source ZIP excluding secrets, dependencies and generated output.
+- [x] Replace the supplied screenshot with a similar live welcome interface, independent brand lettering and goat-fingerprint button, without stretching in portrait or landscape.
+- [x] Fill the entire welcome interface in every orientation with the top-cropped supplied image and keep the entry button aligned.
+- [x] Adapt the supplied main-screen image to portrait and landscape, remove exactly four source pixels from its top, and preserve the interactive symbol alignment.
+- [x] Use the full supplied welcome artwork unchanged with only its goat-fingerprint button interactive; retain honest biometric compatibility feedback.
+- [x] Replace the first screen with the minimal green Vuna/Halisi welcome and goat-fingerprint entry; verify mobile layout and honest biometric compatibility states.
+- [x] Prepare authenticated server boundaries and secure configuration slots for Halisi KYC, selfie and microcredit; undocumented API requests remain blocked.
+- [x] Recheck React useCallback crash: fresh loads of dashboard, advice, financing and the sign-in dialog render without errors at 770×549; old open preview requires a full reload.
+- [ ] Align the prototype with the hackathon's three primary conversational flows: KYC enrollment with selfie, Halisi facial verification, and responsible microcredit application.
+- [ ] Obtain Halisi API documentation and sandbox access — waiting for the preparatory-session materials or user-provided documentation.
+- [ ] Deliver an iOS/Android submission — this project currently provides a web application, not native mobile binaries; a separate supported mobile delivery path must be established.
+- [x] Create French dashboard and agricultural guidance pages.
+- [x] Connect Google/Lovable account access and private farm records to Cloud.
+- [x] Add financing preparation with transparent affordability estimates.
+- [x] Verify desktop/mobile navigation, article reading, sign-in dialog, and financing calculations.
+- [ ] Verify signed-in record creation — blocked by no existing app account; user must connect once.
+- [ ] Halisi biometric enrollment, facial verification, risk assessment and credit submission — blocked by missing Halisi API documentation/access and lending terms.
+- [ ] Conversational AI and photo diagnosis — not implemented in this first version.
+- [ ] Published offline synchronization — not implemented in this first version.
